@@ -21,15 +21,23 @@ const items = [
     ),
   },
   {
-    title: "Alkaline option",
-    body: "A dedicated alkaline range for consumers who prefer water with a carefully considered mineral profile.",
+    title: "Consistent quality",
+    body: "Regular checks and disciplined processes so every batch meets the same high bar for clarity and safety.",
     icon: (
       <svg className="h-7 w-7" viewBox="0 0 24 24" fill="none" aria-hidden>
         <path
-          d="M12 22a7 7 0 007-7c0-4-7-13-7-13S5 11 5 15a7 7 0 007 7z"
+          d="M12 6v6l4 2"
           stroke="currentColor"
           strokeWidth="1.5"
+          strokeLinecap="round"
           strokeLinejoin="round"
+        />
+        <circle
+          cx="12"
+          cy="12"
+          r="9"
+          stroke="currentColor"
+          strokeWidth="1.5"
         />
       </svg>
     ),
@@ -68,7 +76,7 @@ export function ValueProps(): React.ReactElement {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="font-serif text-3xl font-semibold text-[var(--foreground)] sm:text-4xl">
-            Why choose Vedyam
+            Why choose Vrinda
           </h2>
           <p className="mt-4 text-[var(--muted)]">
             Thoughtful sourcing, modern treatment, and packaging you can rely on — whether

@@ -6,15 +6,15 @@ import Image from "next/image";
 export function HeroSection(): React.ReactElement {
   return (
     <section
-      className="relative overflow-hidden border-b border-black/[0.06] bg-gradient-to-b from-[#e8f6fa] via-[var(--background)] to-[var(--background)]"
+      className="relative overflow-hidden border-b border-black/[0.06] bg-gradient-to-b from-[#e8f2e6] via-[var(--background)] to-[var(--background)]"
       aria-labelledby="hero-heading"
     >
       <div
-        className="pointer-events-none absolute -right-32 top-20 h-96 w-96 rounded-full bg-[var(--accent)]/10 blur-3xl"
+        className="pointer-events-none absolute -right-32 top-20 h-96 w-96 rounded-full bg-[var(--accent)]/12 blur-3xl"
         aria-hidden
       />
       <div
-        className="pointer-events-none absolute -left-24 bottom-0 h-72 w-72 rounded-full bg-cyan-200/40 blur-3xl"
+        className="pointer-events-none absolute -left-24 bottom-0 h-72 w-72 rounded-full bg-emerald-200/35 blur-3xl"
         aria-hidden
       />
 
@@ -30,8 +30,8 @@ export function HeroSection(): React.ReactElement {
             Packaged drinking water, elevated for clarity and balance.
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-[var(--muted)]">
-            Vedyam brings you rigorously treated, great-tasting water — including an
-            alkaline line crafted for those who want mineral-aware hydration every day.
+            Vrinda brings you rigorously treated, great-tasting packaged drinking water for
+            your home, workplace, and everywhere in between.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a
@@ -42,7 +42,7 @@ export function HeroSection(): React.ReactElement {
             </a>
             <a
               href="#quality"
-              className="inline-flex items-center justify-center rounded-full border border-[var(--foreground)]/15 bg-[var(--surface)] px-6 py-3 text-sm font-semibold text-[var(--foreground)] transition hover:border-[var(--accent)]/40"
+              className="inline-flex items-center justify-center rounded-full border border-[var(--foreground)]/15 bg-[var(--surface)] px-6 py-3 text-sm font-semibold text-[var(--foreground)] transition hover:border-[var(--accent)]/45"
             >
               How we purify
             </a>
@@ -50,22 +50,15 @@ export function HeroSection(): React.ReactElement {
         </div>
 
         <div className="relative order-1 flex justify-center lg:order-2">
-          <div className="relative aspect-[4/5] w-full max-w-sm">
-            <div
-              className="absolute inset-4 rounded-[2rem] bg-gradient-to-br from-white to-cyan-50/80 shadow-[0_25px_80px_-20px_rgba(6,90,111,0.35)] ring-1 ring-black/5"
-              aria-hidden
+          <div className="flex w-full max-w-sm items-center justify-center rounded-[2rem] bg-white px-6 py-10 shadow-[0_25px_80px_-20px_rgba(31,61,27,0.28)] ring-1 ring-black/[0.06] sm:px-8 sm:py-12">
+            <Image
+              src="/vrinda-bottle.png"
+              alt="Vrinda one litre packaged drinking water bottle"
+              width={640}
+              height={960}
+              className="h-auto max-h-[min(26rem,62vh)] w-auto max-w-[85%] object-contain drop-shadow-md"
+              priority
             />
-            <div className="relative flex h-full items-center justify-center p-8">
-              <Image
-                src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=600&h=750&fit=crop&q=80"
-                alt="Premium bottled drinking water"
-                width={400}
-                height={500}
-                className="relative z-10 max-h-[min(420px,70vh)] w-auto object-contain drop-shadow-2xl"
-                priority
-                unoptimized
-              />
-            </div>
           </div>
         </div>
       </div>

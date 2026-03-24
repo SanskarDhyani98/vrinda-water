@@ -15,13 +15,17 @@ const body = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Vedyam — Premium Packaged Drinking & Alkaline Water",
+  title: "Vrinda — Premium Packaged Drinking Water",
   description:
-    "Naturally balanced, rigorously purified drinking water. Premium packaged and alkaline water for everyday wellness.",
+    "Rigorously purified packaged drinking water for clear taste and dependable quality every day.",
+  icons: {
+    icon: "/vrinda-logo.png",
+    apple: "/vrinda-logo.png",
+  },
   openGraph: {
-    title: "Vedyam — Premium Packaged Drinking & Alkaline Water",
+    title: "Vrinda — Premium Packaged Drinking Water",
     description:
-      "Naturally balanced, rigorously purified drinking water for modern living.",
+      "Rigorously purified packaged drinking water for modern living.",
   },
 };
 

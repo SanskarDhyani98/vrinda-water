@@ -1,13 +1,13 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f4fafc;
-  --foreground: #0c1e2e;
-  --muted: #5a7288;
-  --accent: #0d8aa8;
-  --accent-deep: #065a6f;
+  --background: #f7faf6;
+  --foreground: #142412;
+  --muted: #4d5f4a;
+  --accent: #2e5a27;
+  --accent-deep: #1f3d1b;
   --surface: #ffffff;
-  --ring-glow: rgba(13, 138, 168, 0.25);
+  --ring-glow: rgba(46, 90, 39, 0.22);
 }
 
 @theme inline {
@@ -27,7 +27,6 @@ body {
   font-family: var(--font-body), system-ui, sans-serif;
 }
 
-/* Smooth scroll for in-page anchors */
 html {
   scroll-behavior: smooth;
 }
