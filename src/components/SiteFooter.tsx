@@ -3,10 +3,8 @@ import { BrandLogo } from "@/components/BrandLogo";
 
 const CONTACT = {
   company: "Vrinda Industries",
-  phones: [
-    { display: "+91 81122 71895", tel: "+918112271895" },
-    { display: "+91 89798 31524", tel: "+918979831524" },
-  ],
+  phoneDisplay: "+91 89798 31524",
+  phoneTel: "+918979831524",
   email: "vrindaa101@gmail.com",
   lines: [
     "B-101, Shri Madhva Industrial Estate",
@@ -20,8 +18,6 @@ const CONTACT = {
  * Contact strip and footer links.
  */
 export function SiteFooter(): React.ReactElement {
-  const primaryPhone = CONTACT.phones[0];
-
   return (
     <footer className="mt-auto bg-[var(--surface)]">
       <div
@@ -43,16 +39,14 @@ export function SiteFooter(): React.ReactElement {
                 Contact
               </h3>
               <ul className="mt-4 space-y-3 text-sm text-white/95">
-                {CONTACT.phones.map((p) => (
-                  <li key={p.tel}>
-                    <a
-                      href={`tel:${p.tel}`}
-                      className="font-medium underline decoration-white/40 underline-offset-2 transition hover:decoration-white"
-                    >
-                      {p.display}
-                    </a>
-                  </li>
-                ))}
+                <li>
+                  <a
+                    href={`tel:${CONTACT.phoneTel}`}
+                    className="font-medium underline decoration-white/40 underline-offset-2 transition hover:decoration-white"
+                  >
+                    {CONTACT.phoneDisplay}
+                  </a>
+                </li>
                 <li>
                   <a
                     href={`mailto:${CONTACT.email}`}
@@ -86,7 +80,7 @@ export function SiteFooter(): React.ReactElement {
               Email us
             </a>
             <a
-              href={`tel:${primaryPhone.tel}`}
+              href={`tel:${CONTACT.phoneTel}`}
               className="inline-flex w-fit items-center justify-center rounded-full border border-white/40 bg-white/10 px-6 py-3 text-sm font-semibold text-white backdrop-blur-sm transition hover:bg-white/20"
             >
               Call us
