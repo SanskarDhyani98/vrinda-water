@@ -1,7 +1,7 @@
 import Image from "next/image";
 
 /**
- * Brand story with imagery.
+ * Brand story with product imagery (packaged drinking water).
  */
 export function AboutSection(): React.ReactElement {
   return (
@@ -11,14 +11,17 @@ export function AboutSection(): React.ReactElement {
       aria-labelledby="about-heading"
     >
       <div className="mx-auto grid max-w-6xl gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-8">
-        <div className="relative aspect-[4/3] overflow-hidden rounded-3xl shadow-xl ring-1 ring-black/5">
-          <Image
-            src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&h=600&fit=crop&q=80"
-            alt="Calm water surface"
-            fill
-            className="object-cover"
-            sizes="(max-width: 1024px) 100vw, 50vw"
-          />
+        <div className="relative aspect-[4/3] overflow-hidden rounded-3xl bg-gradient-to-br from-emerald-50 to-[var(--background)] shadow-xl ring-1 ring-black/5">
+          <div className="absolute inset-0 flex items-center justify-center p-8 sm:p-12">
+            <Image
+              src="/vrinda-bottle.png"
+              alt="Vrinda packaged drinking water bottle"
+              width={520}
+              height={780}
+              className="h-full max-h-[min(100%,28rem)] w-auto object-contain object-center drop-shadow-lg"
+              sizes="(max-width: 1024px) 100vw, 50vw"
+            />
+          </div>
         </div>
         <div>
           <h2
